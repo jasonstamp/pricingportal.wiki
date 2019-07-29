@@ -10,5 +10,5 @@ To get started logon at [https://pricingportaltest.azurewebsites.net/](https://p
 
 To get started click on one of the following guides:
 
-* Creating a new agreement
+* [Creating a new agreement](Create-New-Agreement)
 * Modifying an existing SPA
